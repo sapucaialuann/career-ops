@@ -1365,3 +1365,84 @@
 <!-- === Targeted: Mistral === -->
 - [ ] https://jobs.lever.co/mistral/e13149dd-25b0-47e4-92b9-f648c699ce85 | Mistral AI | UX/UI Front-End Engineer
 - [ ] https://jobgether.com/offer/69df2299c646310ee38ef301-mistral-cloud---software-engineer-fullstack-frontend | Mistral AI | Mistral Cloud - Software Engineer, Fullstack/Frontend
+
+<!-- === SCAN 2026-11-22 === -->
+
+<!-- === Ashby — Senior Frontend === -->
+- [ ] https://jobs.ashbyhq.com/plentific/81e89479-f326-4b12-bf99-e0b05a0e5a7f | Plentific | Senior Frontend Engineer - Remote (EU/Spain)
+- [ ] https://jobs.ashbyhq.com/bunch/27056107-4602-4f63-8c91-af2ffe88eb04 | bunch | Staff Frontend Engineer (Remote, Spain)
+- [ ] https://jobs.ashbyhq.com/netboxlabs/b3d5c604-74c9-4e9b-87ca-a63637c535f3 | NetBox Labs | Senior Frontend Engineer, Foundations
+- [ ] https://jobs.ashbyhq.com/peek/04cb9cb5-6024-4273-a7d0-58119cd17f78 | Peek | Senior Front End Engineer
+- [ ] https://jobs.ashbyhq.com/office-hours/e80923fe-f586-4dff-8ade-7811326c31a3 | Office Hours | Senior Frontend Engineer
+
+<!-- === Ashby — Fullstack === -->
+- [ ] https://jobs.ashbyhq.com/clair/df9dcc09-b785-4a5e-94a8-512684391e85 | Clair | Senior Fullstack Engineer, Core Products
+- [ ] https://jobs.ashbyhq.com/Clera/1b05dedb-4578-4221-8d6d-5d8be0604eb7 | Clera | Senior Fullstack Engineer (Remote Germany)
+- [ ] https://jobs.ashbyhq.com/mux/bd297d04-e5c5-4ee9-9a3f-db0951825e2d | Mux | Senior Full Stack Engineer
+- [ ] https://jobs.ashbyhq.com/truelogic/b6a80a21-788f-425e-ac8f-051d2a41929e | Truelogic | Senior Full-Stack Engineer (React/Next.js) - Media Production
+- [ ] https://jobs.ashbyhq.com/hinge-health/eaf35da5-fff9-4e3d-a7ba-9fef78110c84 | Hinge Health | Senior Software Engineer, Fullstack
+- [ ] https://jobs.ashbyhq.com/truelogic/08bd3679-6c11-4037-bcec-0024e93a42ee | Truelogic | Senior Full-stack Engineer (Python/React) - Advertising
+- [ ] https://jobs.ashbyhq.com/taktile/c9d47dd2-3252-4266-a581-b9d1b46e9297 | Taktile | Senior Full-Stack Engineer
+
+<!-- === Ashby — Design Systems & DX === -->
+- [ ] https://jobs.ashbyhq.com/vanta/112c82ea-5825-4121-a43f-5e1902bec35c | Vanta | Senior Software Engineer, AI Developer Experience
+- [ ] https://jobs.ashbyhq.com/bubble/419d9dbe-4703-4364-b75e-58559c3572da | Bubble | Senior Software Engineer, Core Developer Experience
+- [ ] https://jobs.ashbyhq.com/render/5e1edcfd-9bc7-4d87-a393-f213e47a9431 | Render | Staff DX Engineer
+
+<!-- === Ashby — Solutions Engineer === -->
+- [ ] https://jobs.ashbyhq.com/cytora.com/cb594b72-5f15-4737-b92c-b9af0e03816b | Cytora | Solutions and Implementation Engineer
+
+<!-- === Greenhouse — Senior Frontend === -->
+- [ ] https://job-boards.greenhouse.io/lumimeds/jobs/4088606009 | Lumimeds | Senior / Lead Frontend Engineer
+- [ ] https://boards.greenhouse.io/hackerrank/jobs/3803362 | HackerRank | Senior Frontend Engineer (NodeJS + React)
+
+<!-- === Greenhouse — Fullstack === -->
+- [ ] https://job-boards.greenhouse.io/gofasti/jobs/6185721004 | GoFasti | Senior Full-Stack Software Engineer
+- [ ] https://job-boards.greenhouse.io/northbeam/jobs/4726569006 | Northbeam | Senior Fullstack Engineer (Python + TypeScript)
+- [ ] https://job-boards.greenhouse.io/hook/jobs/8922828002 | Hook | Principal Engineer — Full-Stack TypeScript
+
+<!-- === Greenhouse — Design Systems & DX === -->
+- [ ] https://job-boards.greenhouse.io/modernhealth/jobs/8606455002 | Modern Health | Staff Software Engineer, Frontend Platform
+- [ ] https://job-boards.greenhouse.io/mercury/jobs/6233910004 | Mercury | Frontend Engineer, Design Systems
+- [ ] https://job-boards.greenhouse.io/calendly/jobs/8440796002 | Calendly | Senior Frontend Platform Engineer, App Platform
+- [ ] https://job-boards.greenhouse.io/censys/jobs/8697130002 | Censys | Frontend Engineer
+
+<!-- === Greenhouse — Solutions Engineer === -->
+- [ ] https://job-boards.greenhouse.io/postscript/jobs/8733945002 | Postscript | Solutions Engineer
+
+<!-- === Lever — Senior Frontend === -->
+- [ ] https://jobs.lever.co/jobgether/784de964-3717-4e4d-88ca-a5dbbe90a9b5 | Jobgether | Senior Frontend Developer
+- [ ] https://jobs.lever.co/smart-working-solutions/58e13c26-c451-469a-8539-1168a37bc2e4 | Smart Working Solutions | Senior Frontend Engineer - React/Next.js & AWS
+- [ ] https://jobs.lever.co/coderio/5057a0ef-22e0-46fc-bddb-d75b470a6af7 | Coderio | Senior Full-Stack Developer
+
+<!-- === Lever — Solutions & Consulting === -->
+- [ ] https://jobs.lever.co/yuno/615b33e6-e166-4c89-8153-293d466b513e | Yuno | Solutions Engineer
+- [ ] https://jobs.lever.co/versapay/1df6d702-6459-427a-9089-9e3ad6695279 | Versapay | Solutions Engineer
+
+<!-- === Workable — Frontend & Fullstack === -->
+- [ ] https://apply.workable.com/exoticca/j/6E70C84EE2 | Exoticca | Senior Fullstack Engineer
+- [ ] https://apply.workable.com/little-journey/j/B623FCCAA2 | Little Journey | Senior Fullstack Software Engineer
+- [ ] https://apply.workable.com/modern-family-law-1/j/B173E7B33D | Modern Family Law | Senior Frontend React Engineer
+- [ ] https://apply.workable.com/prox-works/j/8532B6EEC3 | Proximity Works | Senior Frontend Engineer (ReactJS)
+
+<!-- === Berlin — Frontend === -->
+- [ ] https://www.arbeitnow.com/jobs/companies/researchgate/senior-frontend-engineer-react-berlin-331519 | ResearchGate | Senior Frontend Engineer - React
+
+<!-- === Berlin — Fullstack === -->
+- [ ] https://careers.smartclip.tv/jobs/7130731-senior-full-stack-software-engineer-f-m-d-react-node-js | smartclip | Senior Full Stack Software Engineer (React/Node.js)
+
+<!-- === Engineering Lead — Frontend === -->
+- [ ] https://jaabz.com/jobs/279857-staff-frontend-engineer-frontend-architect-mfd | factfinder | Staff Frontend Architect & Design System Lead (React)
+
+<!-- === Targeted: Spotify === -->
+- [ ] https://jobs.lever.co/spotify/2344260b-477c-4086-b5a5-842dc4c587f0 | Spotify | Senior Fullstack Engineer - Messaging Platform
+
+<!-- === Targeted: Mistral === -->
+- [ ] https://jobs.lever.co/mistral/aceffeba-c4e9-4b3b-adff-e7e78b986c5c | Mistral AI | Applied AI Engineer, Fullstack Software Engineer - EMEA
+- [ ] https://jobs.lever.co/mistral/de237900-114c-4e39-aa19-671bb3201eee | Mistral AI | Applied AI, Fullstack Software Engineer - Critical and Sovereign Institutions
+
+<!-- === Targeted: Pigment === -->
+- [ ] https://jobs.lever.co/pigment/ff8b5abc-29c2-4df2-8fb6-9c248fb9d2ba | Pigment | Engineering Manager - Frontend (France)
+
+<!-- === Targeted: Attio === -->
+- [ ] https://resuminder.com/jobs/10930-senior-product-engineer-frontend-at-attio | Attio | Senior Product Engineer, Frontend
