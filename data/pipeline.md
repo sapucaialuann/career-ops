@@ -1446,3 +1446,36 @@
 
 <!-- === Targeted: Attio === -->
 - [ ] https://resuminder.com/jobs/10930-senior-product-engineer-frontend-at-attio | Attio | Senior Product Engineer, Frontend
+
+<!-- === SCAN 2026-11-25 === -->
+<!-- URL verification unconfirmed — proxy policy blocks Playwright. Verify liveness before evaluating. -->
+
+<!-- Ashby -->
+- [ ] https://jobs.ashbyhq.com/truemed/9914559a-4321-4aa2-9e0d-c105a2dae33c | Truemed | Senior Full Stack Engineer (Checkout & Payments)
+- [ ] https://jobs.ashbyhq.com/silver/f69efa5f-3be5-4a6c-addd-6e5f43811e4f | Silver.dev | Fullstack Engineer
+- [ ] https://jobs.ashbyhq.com/certa/2eee37a0-31f5-4302-bbaf-0e729b61c9e2 | Certa | Solutions Engineer
+- [ ] https://jobs.ashbyhq.com/turquoise-health/806f5f93-6eb6-4aea-9483-f8f7458e6730 | Turquoise Health | Senior Design Engineer
+
+<!-- Greenhouse -->
+- [ ] https://job-boards.greenhouse.io/reddit/jobs/7751064 | Reddit | Senior Frontend Software Engineer, Home Experience
+- [ ] https://job-boards.greenhouse.io/datagrail/jobs/7722435003 | DataGrail | Implementation Engineer, Consent
+- [ ] https://job-boards.greenhouse.io/gleanwork/jobs/4591195005 | Glean | Solutions Engineer, SLED
+- [ ] https://job-boards.greenhouse.io/launchdarkly/jobs/7886222003 | LaunchDarkly | Staff Frontend Engineer, Feature Management
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/5796302004 | Vercel | Solutions Architect (Remote, UK/Germany)
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/5808568004 | Vercel | Full Stack Engineer, Vercel Dashboard
+- [ ] https://job-boards.greenhouse.io/vercel/jobs/5806749004 | Vercel | Solutions Architect (Hybrid SF/NY/Austin)
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/7875317 | Contentful | Senior Frontend Engineer, Studio (Berlin)
+- [ ] https://job-boards.greenhouse.io/contentful/jobs/7943185 | Contentful | Fullstack Engineer, AI Applications
+
+<!-- Lever -->
+- [ ] https://jobs.lever.co/JetBridge/a1a5c479-ab69-43d7-b03f-c97b8af6f57e | JetBridge | Senior Fullstack Engineer (TypeScript)
+- [ ] https://jobs.lever.co/jobgether/4279390f-1ef9-492d-aa98-51afc3c336f7 | Jobgether | Digital Customer Engineer
+- [ ] https://jobs.lever.co/pigment/25f44578-bc59-426c-b4e7-a9d6a6e2529d | Pigment | Engineering Manager - Frontend (UK)
+- [ ] https://jobs.lever.co/mistral/ac195fdb-1731-4ce2-b47e-c1bb8c72c59d | Mistral AI | Applied AI Engineer, Prototyping
+
+<!-- Workable -->
+- [ ] https://apply.workable.com/adverity/j/9438CFE5B3 | Adverity | Senior Full Stack Engineer
+
+<!-- Aggregators -->
+- [ ] https://www.remotefront.com/remote-jobs/a-hub-senior-fullstack-utvecklare-till-fortnox-xadsr | A-hub | Senior Fullstack Developer (Fortnox)
+- [ ] https://freehire.me/jobs/senior-fullstack-engineer-node-js-react-js-m-f-d-berlin-posted-on-11-11-2026-redcare-pharmacy-74nxzuha | Redcare Pharmacy | Senior Fullstack Engineer (Node.js/React, Berlin)
