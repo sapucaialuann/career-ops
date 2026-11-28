@@ -1479,3 +1479,27 @@
 <!-- Aggregators -->
 - [ ] https://www.remotefront.com/remote-jobs/a-hub-senior-fullstack-utvecklare-till-fortnox-xadsr | A-hub | Senior Fullstack Developer (Fortnox)
 - [ ] https://freehire.me/jobs/senior-fullstack-engineer-node-js-react-js-m-f-d-berlin-posted-on-11-11-2026-redcare-pharmacy-74nxzuha | Redcare Pharmacy | Senior Fullstack Engineer (Node.js/React, Berlin)
+
+<!-- === SCAN 2026-11-28 === -->
+
+<!-- Greenhouse -->
+- [ ] https://job-boards.greenhouse.io/greenhouse/jobs/7087691 | Greenhouse Software | Fullstack Software Engineer
+- [ ] https://job-boards.eu.greenhouse.io/raisin/jobs/4725229101 | Raisin | Engineering Lead, Frontend & Mobile Platform
+
+<!-- Lever -->
+- [ ] https://jobs.lever.co/relay/c6b3b4ee-c526-4ebf-af06-a8f9e9090178 | Relay | Lead Frontend Developer (React, TypeScript)
+- [ ] https://jobs.lever.co/AviveSolutions/3615b0c4-6c97-4ec1-825a-1bf0e2c6eef6 | Aviva Solutions | Senior Frontend Engineer
+- [ ] https://jobs.lever.co/mistral/4eca6d89-c813-4f50-969c-b3ea88b6b956 | Mistral AI | Applied AI Engineer, Fullstack
+- [ ] https://jobs.lever.co/mistral/ac6b246b-d191-4245-81b0-ba4685af0430 | Mistral AI | Software Engineer, Team Lead - Product (TypeScript)
+
+<!-- Berlin direct -->
+- [ ] https://staffbase.com/jobs/senior-frontend-engineer-mico-R958-berlin-8055810002 | Staffbase | Senior Frontend Engineer (Berlin)
+- [ ] https://miro.com/careers/vacancy/8305233002 | Miro | Senior Frontend Software Engineer (Berlin)
+
+<!-- Attio -->
+- [ ] https://attio.com/careers/senior-product-engineer-frontend | Attio | Senior Product Engineer [Frontend]
+- [ ] https://attio.com/careers/senior-product-engineer-frontend-remote | Attio | Senior Product Engineer [Frontend] (Remote EU)
+
+<!-- Lovable -->
+- [ ] https://lovable.dev/careers/fullstack-product-engineer-b98947 | Lovable | Fullstack Product Engineer (Stockholm)
+- [ ] https://lovable.dev/careers/fullstack-growth-engineer-8e1ad0 | Lovable | Fullstack Growth Engineer (London)
